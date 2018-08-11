@@ -25,46 +25,5 @@ So... let's get started.
 * 2x Battery holder
 * 1x Lanyard
 
-## Step 1
-Pre-tin dem pads yo!
--Pic goes here
-
-## Step 2
-Solder on the resistors...
--Pic goes here
-
-## Step 3
-Solder the RED LEDs
--Pic goes here, how to identify which are red/green
-
-## Step 4
-Solder the GREEN LEDs
--Pic goes here, how to identify which are red/green
-
-## Step 5
-Solder the switch
--Pic
-
-## Step 6
-Solder the ws2812b LEDS
--Pic
-
-## Step 7
-Solder the MCU
--Pic
-
-## Step 8 
-Solder the header
--Pic
-
-## Step 9
-Solder the battery holders
-
-## Step 10
-Program the fecker!
-
-## Step 11
-???
-
-## Step 12
-Profit!
+## Step 1 to 12
+![](https://i.imgur.com/iRW7S9S.jpg)
